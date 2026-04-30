@@ -1,0 +1,2 @@
+# Config placeholder
+DEBUG = True
